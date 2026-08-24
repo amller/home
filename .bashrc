@@ -22,6 +22,11 @@ export SUDO_EDITOR="vim"
 # sudo alias compatibility
 alias sudo="sudo "
 
+# replace cd with pushd
+cd () {
+    test $# -eq 0 && pushd "$HOME" 1>/dev/null || pushd "$@" 1>/dev/null
+}
+
 # read aliases from ~/.bash_aliases
 test -f ~/.bash_aliases && . ~/.bash_aliases
 
