@@ -17,6 +17,9 @@
 !.config/mozilla/firefox/rqdd5h6w.default-release/
 !.config/mozilla/firefox/rqdd5h6w.default-release/customKeys.json
 !.config/mozilla/firefox/rqdd5h6w.default-release/user.js
+!.config/sh.cider.genten/
+!.config/sh.cider.genten/client-options.yml
+!.config/sh.cider.genten/spa-config.yml
 !.config/wireplumber/
 !.config/wireplumber/wireplumber.conf.d/
 !.config/wireplumber/wireplumber.conf.d/51-wavexlr.conf

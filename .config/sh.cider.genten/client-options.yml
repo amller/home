@@ -1,0 +1,10 @@
+chromeFlags: []
+forceSteamDeck: false
+enableTrayIcon: false
+hardwareAcceleration: default
+linux:
+  gtkVersion: "4"
+  ozonePlatform: x11
+macos:
+  enableVibrancy: true
+  vibrancyType: sidebar
