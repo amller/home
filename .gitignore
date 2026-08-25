@@ -10,6 +10,8 @@
 !.bash_logout
 !.bashrc
 !.config/
+!.config/btop/
+!.config/btop/btop.conf
 !.config/mozilla/
 !.config/mozilla/firefox/
 !.config/mozilla/firefox/rqdd5h6w.default-release/
