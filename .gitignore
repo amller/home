@@ -24,4 +24,8 @@
 !.config/wireplumber/wireplumber.conf.d/
 !.config/wireplumber/wireplumber.conf.d/51-wavexlr.conf
 !.gitconfig
+!.local/
+!.local/share/
+!.local/share/applications/
+!.local/share/applications/org.gnome.Ptyxis.desktop
 !.vimrc
