@@ -3,7 +3,7 @@
 
 # Keep this
 !.gitignore
-!.gitman
+!.gitman.sh
 
 # Files managed via git
 !.bash_aliases

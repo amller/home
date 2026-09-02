@@ -1,0 +1,1 @@
+/home/arthur/Documents/workspace/gitman/.gitman.sh

@@ -31,4 +31,4 @@ cd () {
 test -f ~/.bash_aliases && . ~/.bash_aliases
 
 # add gitman
-test -f ~/.gitman && . ~/.gitman
+test -f ~/.gitman.sh && . ~/.gitman.sh
