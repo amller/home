@@ -367,7 +367,7 @@ appleMusic:
     singLyrics: true
     staticLyrics: false
   libraryAlbums:
-    sortBy: none
+    sortBy: artist
     order: asc
   librarySongs:
     sortBy: none
