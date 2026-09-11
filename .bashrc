@@ -6,7 +6,7 @@
 [[ $- != *i* ]] && return
 
 # set primary prompt string
-PS1="[\u@\h \W]$(test $USER = root && echo '#' || echo '\$') "
+PS1="[\u@\h \W]\$ "
 
 # save history to bash history when multiple sessions are open
 export PROMPT_COMMAND="history -a"
