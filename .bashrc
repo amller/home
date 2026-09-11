@@ -9,11 +9,14 @@
 PS1="[\u@\h \W]\$ "
 
 # save history to bash history when multiple sessions are open
-export PROMPT_COMMAND="history -a"
+shopt -s histappend
+PROMPT_COMMAND="history -a"
 
-# bash history size
-export HISTFILESIZE=-1
-export HISTSIZE=100000
+# "Those who cannot remember the past are condemned to repeat it." - George Santayana
+HISTCONTROL="ignoreboth:erasedups"
+HISTIGNORE="clear:exit:ls:pwd"
+HISTFILESIZE=-1
+HISTSIZE=100000
 
 # vim is the default editor
 export EDITOR="vim"
