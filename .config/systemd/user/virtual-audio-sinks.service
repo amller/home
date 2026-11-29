@@ -1,0 +1,16 @@
+#.config/systemd/user/
+[Unit]
+Description=Create split audio sinks
+After=pipewire-pulse.service wireplumber.service
+Wants=wireplumber.service
+PartOf=pipewire-pulse.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStartPre=/bin/sh -c 'for i in $$(seq 1 50); do pactl info >/dev/null 2>&1 && exit 0; sleep 0.2; done; exit 1'
+ExecStart=/bin/sh -c 'pactl load-module module-null-sink sink_name=game_sink sink_properties=device.description=Game; pactl load-module module-null-sink sink_name=music_sink sink_properties=device.description=Music; pactl load-module module-null-sink sink_name=vc_sink sink_properties=device.description=Voice-Chat; pactl load-module module-null-sink sink_name=browser_sink sink_properties=device.description=Browser; output="$$(pactl get-default-sink)"; pactl load-module module-loopback source=game_sink.monitor sink="$$output" sink_input_properties=application.name=Game-Audio; pactl load-module module-loopback source=music_sink.monitor sink="$$output" sink_input_properties=application.name=Music-Audio; pactl load-module module-loopback source=vc_sink.monitor sink="$$output" sink_input_properties=application.name=VoiceChat-Audio; pactl load-module module-loopback source=browser_sink.monitor sink="$$output" sink_input_properties=application.name=Browser-Audio'
+
+[Install]
+WantedBy=pipewire-pulse.service
+

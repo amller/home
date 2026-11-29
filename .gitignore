@@ -20,6 +20,11 @@
 !.config/sh.cider.genten/
 !.config/sh.cider.genten/client-options.yml
 !.config/sh.cider.genten/spa-config.yml
+!.config/systemd/
+!.config/systemd/user/
+!.config/systemd/user/pipewire-pulse.service.wants/
+!.config/systemd/user/pipewire-pulse.service.wants/virtual-audio-sinks.service
+!.config/systemd/user/virtual-audio-sinks.service
 !.config/wireplumber/
 !.config/wireplumber/wireplumber.conf.d/
 !.config/wireplumber/wireplumber.conf.d/51-wavexlr.conf
