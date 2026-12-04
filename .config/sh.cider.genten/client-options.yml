@@ -5,6 +5,13 @@ hardwareAcceleration: default
 linux:
   gtkVersion: "4"
   ozonePlatform: wayland
+  useMpris: true
+  mprisPromoted: true
 macos:
   enableVibrancy: true
   vibrancyType: sidebar
+v8OptimizeForSize: true
+smoothScrolling: true
+useProxy: false
+proxyServer: ""
+proxyPAC: ""
