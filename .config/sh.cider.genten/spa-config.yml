@@ -638,31 +638,23 @@ appleMusic:
           y: 2
           w: 6
           h: 2
-        - instanceId: 0ab25338-3586-4f81-a8e1-3e52f4e5ff90
-          type: artistFeed
-          x: 0
-          y: 4
-          w: 2
-          h: 2
-          options:
-            view: grid
-        - instanceId: c2c31ffc-ae85-4b0a-b330-8c5b33fa803c
-          type: fromShazam
-          x: 0
-          y: 11
-          w: 2
-          h: 2
         - instanceId: a3dabafd-8c4a-46c0-a916-b632a081b7d8
           type: madeForYou
           x: 0
           y: 7
           w: 4
           h: 2
+        - instanceId: c2c31ffc-ae85-4b0a-b330-8c5b33fa803c
+          type: fromShazam
+          x: 0
+          y: 11
+          w: 2
+          h: 2
       columns: 6
       narrowBreakpoint: 720
       showGreeting: true
       cardBackgrounds: false
-      revision: 67
+      revision: 72
     followedArtists: []
   browse:
     hideHeroItems: false
@@ -675,8 +667,9 @@ appleMusic:
   podcasts:
     following: []
   deadCatalogIds:
-    sid: ""
-    ids: {}
+    sid: de
+    ids:
+      "1440773626": 1797615770807
 casting:
   enabled: false
   chromecast:
